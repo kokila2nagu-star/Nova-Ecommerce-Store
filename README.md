@@ -119,4 +119,6 @@ Nova focuses on a calm and pleasant shopping experience with a pastel-themed int
 
 ## © Copyright
 
+Enjoy buying useful products from NOVA
+
 © 2026 Nova Store. All Rights Reserved.
