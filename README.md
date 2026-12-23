@@ -115,7 +115,7 @@ Nova focuses on a calm and pleasant shopping experience with a pastel-themed int
 
 ## 📌 Project Name
 
-**Nova E-Commerce Store 🌸**
+**Nova E-Commerce Store 🌸**- Shop your favourites products
 
 ## © Copyright
 
